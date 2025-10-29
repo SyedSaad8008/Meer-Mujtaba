@@ -1,0 +1,20 @@
+TEXT EDITOR BUFFER SIMULATION (Linked List)
+
+1. Insert Character
+2. Delete Character (Backspace)
+3. Move Cursor Left
+4. Move Cursor Right
+5. Display Current Text
+6. Clear Buffer
+7. Exit
+-----------------------------
+Enter your choice: 1
+Enter a character to insert: H
+Inserted 'H' successfully.
+
+Enter your choice: 1
+Enter a character to insert: i
+Inserted 'i' successfully.
+
+Enter your choice: 5
+Current Text: Hi
